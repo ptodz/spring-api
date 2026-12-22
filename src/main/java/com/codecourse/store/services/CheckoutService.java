@@ -31,6 +31,7 @@ public class CheckoutService {
 
         var order = Order.fromCart(cart, authService.getCurrentUser());
         orderRepository.save(order);
+
         cartService.clearCart(cart.getId());
         return new CheckoutResponse(order.getId());
     }
