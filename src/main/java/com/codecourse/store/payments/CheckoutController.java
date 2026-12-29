@@ -1,14 +1,9 @@
-package com.codecourse.store.controllers;
+package com.codecourse.store.payments;
 
-import com.codecourse.store.dtos.CheckoutRequest;
-import com.codecourse.store.dtos.CheckoutResponse;
 import com.codecourse.store.dtos.ErrorDto;
 import com.codecourse.store.exceptions.CartEmptyException;
 import com.codecourse.store.exceptions.CartNotFoundException;
-import com.codecourse.store.exceptions.PaymentException;
 import com.codecourse.store.repositories.OrderRepository;
-import com.codecourse.store.services.CheckoutService;
-import com.codecourse.store.services.WebhookRequest;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

@@ -1,9 +1,8 @@
-package com.codecourse.store.services;
+package com.codecourse.store.payments;
 
 import com.codecourse.store.entities.Order;
 import com.codecourse.store.entities.OrderItem;
 import com.codecourse.store.entities.PaymentStatus;
-import com.codecourse.store.exceptions.PaymentException;
 import com.stripe.exception.SignatureVerificationException;
 import com.stripe.exception.StripeException;
 import com.stripe.model.Event;

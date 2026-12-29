@@ -1,4 +1,4 @@
-package com.codecourse.store.dtos;
+package com.codecourse.store.payments;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

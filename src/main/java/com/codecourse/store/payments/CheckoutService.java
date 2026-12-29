@@ -1,13 +1,12 @@
-package com.codecourse.store.services;
+package com.codecourse.store.payments;
 
-import com.codecourse.store.dtos.CheckoutRequest;
-import com.codecourse.store.dtos.CheckoutResponse;
 import com.codecourse.store.entities.Order;
 import com.codecourse.store.exceptions.CartEmptyException;
 import com.codecourse.store.exceptions.CartNotFoundException;
-import com.codecourse.store.exceptions.PaymentException;
 import com.codecourse.store.repositories.CartRepository;
 import com.codecourse.store.repositories.OrderRepository;
+import com.codecourse.store.services.AuthService;
+import com.codecourse.store.services.CartService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

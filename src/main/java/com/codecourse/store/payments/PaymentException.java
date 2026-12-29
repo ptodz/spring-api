@@ -1,4 +1,4 @@
-package com.codecourse.store.exceptions;
+package com.codecourse.store.payments;
 
 import lombok.NoArgsConstructor;
 

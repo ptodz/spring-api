@@ -1,4 +1,4 @@
-package com.codecourse.store.services;
+package com.codecourse.store.payments;
 
 import com.codecourse.store.entities.PaymentStatus;
 import lombok.AllArgsConstructor;

@@ -1,4 +1,4 @@
-package com.codecourse.store.config;
+package com.codecourse.store.payments;
 
 import com.stripe.Stripe;
 import jakarta.annotation.PostConstruct;
